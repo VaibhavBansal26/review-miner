@@ -3,6 +3,10 @@
 Load thousands of product reviews and get the themes inside them: recurring complaints, praise and
 feature requests, each with a weekly trend line, spike alerts, and real quotes as evidence.
 
+![Review Miner dashboard: summary cards, theme list with sparklines, and a theme's weekly trend and quotes](docs/dashboard.png)
+
+*About 16,000 Amazon subscription-box reviews, grouped into 60 themes.*
+
 ## Run it
 
 ```bash
