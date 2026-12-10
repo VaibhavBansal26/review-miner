@@ -1,0 +1,18 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: review-miner-db
+    environment:
+      POSTGRES_USER: miner
+      POSTGRES_PASSWORD: miner
+      POSTGRES_DB: reviews
+    ports:
+      - "5455:5432"
+    volumes:
+      - review_miner_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U miner -d reviews"]
+      interval: 3s
+      retries: 20
+volumes:
+  review_miner_pg:

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review Miner</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Review Miner</div>
+  <div class="filters">
+    <label class="field">
+      <span>Product</span>
+      <select id="product"><option value="">All products</option></select>
+    </label>
+    <div class="seg" id="kindFilter" role="radiogroup" aria-label="Theme type">
+      <button data-kind="" class="on">All</button>
+      <button data-kind="complaint"><i class="dot complaint"></i>Complaints</button>
+      <button data-kind="praise"><i class="dot praise"></i>Praise</button>
+      <button data-kind="request"><i class="dot request"></i>Requests</button>
+    </div>
+    <form id="searchForm" class="search">
+      <input id="searchInput" type="search" placeholder="Search all reviews… e.g. &quot;cancel subscription&quot; -refund">
+    </form>
+  </div>
+  <div class="actions">
+    <span id="jobPill" class="pill hidden"></span>
+    <button id="openImport" class="btn primary">Import</button>
+  </div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+<section class="alerts" id="alerts"></section>
+
+<nav class="tabs">
+  <button data-tab="themes" class="on">Themes</button>
+  <button data-tab="map">Theme map</button>
+  <button data-tab="search" id="searchTab" class="hidden">Search results</button>
+</nav>
+
+<main id="tab-themes" class="layout">
+  <aside class="theme-list">
+    <div class="list-head">
+      <span id="themeCount" class="muted"></span>
+      <select id="sortThemes" aria-label="Sort themes">
+        <option value="size">Most reviews</option>
+        <option value="momentum">Rising (last 12 wks)</option>
+        <option value="spikes">Most spikes</option>
+        <option value="sentiment">Most negative</option>
+      </select>
+    </div>
+    <div id="themes"></div>
+  </aside>
+  <section class="detail" id="detail">
+    <div class="empty">Pick a theme to see its trend, quotes and reviews.</div>
+  </section>
+</main>
+
+<main id="tab-map" class="hidden map-wrap">
+  <div class="map-head">
+    <div>
+      <h2>Theme map</h2>
+      <p class="muted">Each dot is a review, placed by UMAP from its embedding. Nearby dots say similar things. Hover a dot to read it, click to open its theme.</p>
+    </div>
+    <div class="legend" id="mapLegend"></div>
+  </div>
+  <div class="map-box"><canvas id="mapCanvas"></canvas><div id="mapTip" class="tip hidden"></div></div>
+</main>
+
+<main id="tab-search" class="hidden search-wrap"></main>
+
+<dialog id="importDialog">
+  <form method="dialog" class="dlg-head"><h2>Import reviews</h2><button class="icon" aria-label="Close">✕</button></form>
+  <div class="dlg-body">
+    <h3>Upload a CSV</h3>
+    <p class="muted small">Needs a review-text column (<code>text</code>, <code>review</code>, <code>body</code>…). Optional: <code>date</code>, <code>product</code>, <code>rating</code>, <code>title</code>, <code>id</code>. Duplicates (same text + product) are skipped.</p>
+    <form id="csvForm" class="stack">
+      <input type="file" name="file" accept=".csv,text/csv" required>
+      <label class="field"><span>Product tag (if the CSV has no product column)</span><input name="product" placeholder="e.g. Mobile app"></label>
+      <label class="check"><input type="checkbox" name="recluster"> Re-discover themes after import (otherwise new reviews join the nearest existing theme)</label>
+      <button class="btn primary">Upload and process</button>
+    </form>
+    <hr>
+    <h3>Load a public dataset</h3>
+    <p class="muted small">Streams reviews from the Amazon Reviews 2023 dataset (McAuley Lab) on Hugging Face.</p>
+    <form id="dsForm" class="stack">
+      <select name="key" id="dsKey"></select>
+      <label class="field"><span>Max reviews</span><input name="limit" type="number" value="20000" min="100" step="1000"></label>
+      <button class="btn">Load dataset</button>
+    </form>
+    <hr>
+    <h3>Re-run theme discovery</h3>
+    <form id="rerunForm" class="stack">
+      <label class="field"><span>Min cluster size (blank = automatic)</span><input name="mcs" type="number" min="5" placeholder="auto"></label>
+      <button class="btn">Re-cluster everything</button>
+    </form>
+    <p id="importMsg" class="small"></p>
+  </div>
+</dialog>
+
+<div id="tooltip" class="tip hidden"></div>
+<script src="/static/charts.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

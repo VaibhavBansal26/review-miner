@@ -1,0 +1,634 @@
+review_id,date,rating,review
+syn-0,2026-06-02,5,"Cross-device sync just works, never lost a note. Really. (#0)"
+syn-1,2026-06-06,4,"Cross-device sync just works, never lost a note. Please fix soon. (#1)"
+syn-2,2026-06-07,5,"Cross-device sync just works, never lost a note. (#2)"
+syn-3,2026-06-02,4,Notes sync flawlessly across devices. Really. (#3)
+syn-4,2026-06-05,5,"Cross-device sync just works, never lost a note. Please fix soon. (#4)"
+syn-5,2026-06-02,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#5)"
+syn-6,2026-06-06,4,"Simple and elegant UI, easy to find everything. Please fix soon. (#6)"
+syn-7,2026-06-02,4,"Simple and elegant UI, easy to find everything. (#7)"
+syn-8,2026-06-07,5,The editor is snappy and the design is beautiful. (#8)
+syn-9,2026-06-06,5,The editor is snappy and the design is beautiful. Really. (#9)
+syn-10,2026-06-04,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#10)"
+syn-11,2026-06-01,4,"Clean, fast interface. Best notes app I've used. Five years user here. (#11)"
+syn-12,2026-06-03,2,"Price went up again, $12 a month is too much. Otherwise fine. (#12)"
+syn-13,2026-06-04,2,Too pricey compared to free alternatives. Five years user here. (#13)
+syn-14,2026-06-05,2,Too pricey compared to free alternatives. Five years user here. (#14)
+syn-15,2026-06-01,2,"Constant crashes after the update, lost an hour of writing. Hope this helps. (#15)"
+syn-16,2026-06-02,4,Would love to see a dark mode option. Hope this helps. (#16)
+syn-17,2026-06-05,3,Would love to see a dark mode option. Really. (#17)
+syn-18,2026-06-02,4,Would love to see a dark mode option. Hope this helps. (#18)
+syn-19,2026-06-01,4,Please add an OLED dark theme. (#19)
+syn-20,2026-06-07,3,Please add export to PDF and Markdown. Five years user here. (#20)
+syn-21,2026-06-01,4,It would be great if I could export notebooks to Markdown. Otherwise fine. (#21)
+syn-22,2026-06-07,3,It would be great if I could export notebooks to Markdown. Please fix soon. (#22)
+syn-23,2026-06-14,4,"Cross-device sync just works, never lost a note. Really. (#23)"
+syn-24,2026-06-12,5,Notes sync flawlessly across devices. Hope this helps. (#24)
+syn-25,2026-06-12,4,"Cross-device sync just works, never lost a note. Five years user here. (#25)"
+syn-26,2026-06-08,4,"Sync between my phone and laptop is instant, love it. Five years user here. (#26)"
+syn-27,2026-06-08,4,"Simple and elegant UI, easy to find everything. Really. (#27)"
+syn-28,2026-06-12,5,The editor is snappy and the design is beautiful. Five years user here. (#28)
+syn-29,2026-06-08,5,"Clean, fast interface. Best notes app I've used. Hope this helps. (#29)"
+syn-30,2026-06-09,5,The editor is snappy and the design is beautiful. Five years user here. (#30)
+syn-31,2026-06-11,1,"Price went up again, $12 a month is too much. Really. (#31)"
+syn-32,2026-06-10,2,Too pricey compared to free alternatives. Really. (#32)
+syn-33,2026-06-13,1,Too pricey compared to free alternatives. Hope this helps. (#33)
+syn-34,2026-06-10,2,"Price went up again, $12 a month is too much. Please fix soon. (#34)"
+syn-35,2026-06-08,2,Too pricey compared to free alternatives. Five years user here. (#35)
+syn-36,2026-06-12,1,App crashes every time I open a note since the latest update. Please fix soon. (#36)
+syn-37,2026-06-13,2,App crashes every time I open a note since the latest update. Hope this helps. (#37)
+syn-38,2026-06-10,4,Please add an OLED dark theme. Hope this helps. (#38)
+syn-39,2026-06-08,3,Would love to see a dark mode option. Please fix soon. (#39)
+syn-40,2026-06-10,4,Would love to see a dark mode option. (#40)
+syn-41,2026-06-12,4,It would be great if I could export notebooks to Markdown. Really. (#41)
+syn-42,2026-06-09,4,Please add export to PDF and Markdown. Five years user here. (#42)
+syn-43,2026-06-10,4,It would be great if I could export notebooks to Markdown. Really. (#43)
+syn-44,2026-06-19,4,"Sync between my phone and laptop is instant, love it. (#44)"
+syn-45,2026-06-16,5,Notes sync flawlessly across devices. Really. (#45)
+syn-46,2026-06-16,5,"Sync between my phone and laptop is instant, love it. Five years user here. (#46)"
+syn-47,2026-06-15,4,"Cross-device sync just works, never lost a note. Hope this helps. (#47)"
+syn-48,2026-06-17,4,"Cross-device sync just works, never lost a note. Five years user here. (#48)"
+syn-49,2026-06-15,5,Notes sync flawlessly across devices. Otherwise fine. (#49)
+syn-50,2026-06-16,5,"Cross-device sync just works, never lost a note. Hope this helps. (#50)"
+syn-51,2026-06-15,4,"Clean, fast interface. Best notes app I've used. (#51)"
+syn-52,2026-06-16,5,The editor is snappy and the design is beautiful. Really. (#52)
+syn-53,2026-06-15,5,The editor is snappy and the design is beautiful. Hope this helps. (#53)
+syn-54,2026-06-18,5,"Simple and elegant UI, easy to find everything. Otherwise fine. (#54)"
+syn-55,2026-06-18,5,"Simple and elegant UI, easy to find everything. Five years user here. (#55)"
+syn-56,2026-06-17,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#56)"
+syn-57,2026-06-18,1,"Price went up again, $12 a month is too much. (#57)"
+syn-58,2026-06-18,2,The subscription is too expensive for a notes app. (#58)
+syn-59,2026-06-16,1,Too pricey compared to free alternatives. Hope this helps. (#59)
+syn-60,2026-06-21,2,Too pricey compared to free alternatives. Please fix soon. (#60)
+syn-61,2026-06-16,1,Too pricey compared to free alternatives. Five years user here. (#61)
+syn-62,2026-06-15,1,Too pricey compared to free alternatives. Five years user here. (#62)
+syn-63,2026-06-19,3,Please add export to PDF and Markdown. Please fix soon. (#63)
+syn-64,2026-06-20,3,Please add export to PDF and Markdown. Please fix soon. (#64)
+syn-65,2026-06-17,3,Please add export to PDF and Markdown. Really. (#65)
+syn-66,2026-06-19,4,Wish I could export all my notes at once. (#66)
+syn-67,2026-06-24,4,"Cross-device sync just works, never lost a note. (#67)"
+syn-68,2026-06-25,4,Notes sync flawlessly across devices. Really. (#68)
+syn-69,2026-06-23,4,Notes sync flawlessly across devices. Otherwise fine. (#69)
+syn-70,2026-06-23,4,"Cross-device sync just works, never lost a note. (#70)"
+syn-71,2026-06-25,5,"Clean, fast interface. Best notes app I've used. (#71)"
+syn-72,2026-06-23,5,"Clean, fast interface. Best notes app I've used. Five years user here. (#72)"
+syn-73,2026-06-26,5,"Simple and elegant UI, easy to find everything. Really. (#73)"
+syn-74,2026-06-24,4,"Clean, fast interface. Best notes app I've used. Please fix soon. (#74)"
+syn-75,2026-06-22,4,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#75)"
+syn-76,2026-06-25,4,"Clean, fast interface. Best notes app I've used. (#76)"
+syn-77,2026-06-25,2,Too pricey compared to free alternatives. Really. (#77)
+syn-78,2026-06-22,2,The subscription is too expensive for a notes app. Five years user here. (#78)
+syn-79,2026-06-24,2,"Update broke the app, it freezes and crashes when I search. Really. (#79)"
+syn-80,2026-06-24,2,"Constant crashes after the update, lost an hour of writing. Otherwise fine. (#80)"
+syn-81,2026-06-26,1,App crashes every time I open a note since the latest update. Otherwise fine. (#81)
+syn-82,2026-06-23,3,I wish there was a true dark mode for night writing. Really. (#82)
+syn-83,2026-06-26,4,Please add an OLED dark theme. Please fix soon. (#83)
+syn-84,2026-06-26,4,Would love to see a dark mode option. (#84)
+syn-85,2026-07-05,5,"Cross-device sync just works, never lost a note. Please fix soon. (#85)"
+syn-86,2026-07-02,5,Notes sync flawlessly across devices. Hope this helps. (#86)
+syn-87,2026-06-30,5,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#87)"
+syn-88,2026-06-29,5,"Cross-device sync just works, never lost a note. Really. (#88)"
+syn-89,2026-06-30,4,"Sync between my phone and laptop is instant, love it. Please fix soon. (#89)"
+syn-90,2026-07-03,5,Notes sync flawlessly across devices. Five years user here. (#90)
+syn-91,2026-06-29,5,The editor is snappy and the design is beautiful. Hope this helps. (#91)
+syn-92,2026-07-04,5,"Simple and elegant UI, easy to find everything. (#92)"
+syn-93,2026-06-29,4,"Simple and elegant UI, easy to find everything. Really. (#93)"
+syn-94,2026-06-30,5,The editor is snappy and the design is beautiful. Otherwise fine. (#94)
+syn-95,2026-07-03,1,Too pricey compared to free alternatives. (#95)
+syn-96,2026-06-30,1,Too pricey compared to free alternatives. Please fix soon. (#96)
+syn-97,2026-07-05,1,App crashes every time I open a note since the latest update. (#97)
+syn-98,2026-07-01,2,"Update broke the app, it freezes and crashes when I search. Hope this helps. (#98)"
+syn-99,2026-07-11,4,"Cross-device sync just works, never lost a note. Really. (#99)"
+syn-100,2026-07-11,4,"Sync between my phone and laptop is instant, love it. Really. (#100)"
+syn-101,2026-07-10,5,"Cross-device sync just works, never lost a note. (#101)"
+syn-102,2026-07-12,4,"Cross-device sync just works, never lost a note. Otherwise fine. (#102)"
+syn-103,2026-07-11,4,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#103)"
+syn-104,2026-07-11,5,Notes sync flawlessly across devices. Really. (#104)
+syn-105,2026-07-10,5,Notes sync flawlessly across devices. Five years user here. (#105)
+syn-106,2026-07-09,4,Notes sync flawlessly across devices. Really. (#106)
+syn-107,2026-07-09,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#107)"
+syn-108,2026-07-10,5,The editor is snappy and the design is beautiful. Hope this helps. (#108)
+syn-109,2026-07-09,4,"Clean, fast interface. Best notes app I've used. Hope this helps. (#109)"
+syn-110,2026-07-09,5,"Clean, fast interface. Best notes app I've used. (#110)"
+syn-111,2026-07-09,4,"Simple and elegant UI, easy to find everything. Really. (#111)"
+syn-112,2026-07-12,4,"Clean, fast interface. Best notes app I've used. Five years user here. (#112)"
+syn-113,2026-07-10,5,"Clean, fast interface. Best notes app I've used. Really. (#113)"
+syn-114,2026-07-12,2,Too pricey compared to free alternatives. Really. (#114)
+syn-115,2026-07-12,2,Too pricey compared to free alternatives. Hope this helps. (#115)
+syn-116,2026-07-10,2,Too pricey compared to free alternatives. Really. (#116)
+syn-117,2026-07-08,2,"Constant crashes after the update, lost an hour of writing. (#117)"
+syn-118,2026-07-10,4,I wish there was a true dark mode for night writing. Otherwise fine. (#118)
+syn-119,2026-07-09,3,I wish there was a true dark mode for night writing. Five years user here. (#119)
+syn-120,2026-07-09,3,Please add an OLED dark theme. Hope this helps. (#120)
+syn-121,2026-07-10,3,Wish I could export all my notes at once. Hope this helps. (#121)
+syn-122,2026-07-06,4,It would be great if I could export notebooks to Markdown. Hope this helps. (#122)
+syn-123,2026-07-09,3,Wish I could export all my notes at once. (#123)
+syn-124,2026-07-19,4,"Cross-device sync just works, never lost a note. Hope this helps. (#124)"
+syn-125,2026-07-14,4,"Sync between my phone and laptop is instant, love it. Five years user here. (#125)"
+syn-126,2026-07-14,4,Notes sync flawlessly across devices. Otherwise fine. (#126)
+syn-127,2026-07-19,4,Notes sync flawlessly across devices. Otherwise fine. (#127)
+syn-128,2026-07-16,4,Notes sync flawlessly across devices. Otherwise fine. (#128)
+syn-129,2026-07-15,5,"Clean, fast interface. Best notes app I've used. (#129)"
+syn-130,2026-07-16,5,"Clean, fast interface. Best notes app I've used. Five years user here. (#130)"
+syn-131,2026-07-15,5,"Clean, fast interface. Best notes app I've used. (#131)"
+syn-132,2026-07-16,4,The editor is snappy and the design is beautiful. Please fix soon. (#132)
+syn-133,2026-07-18,2,Too pricey compared to free alternatives. Really. (#133)
+syn-134,2026-07-17,2,"Price went up again, $12 a month is too much. Otherwise fine. (#134)"
+syn-135,2026-07-13,2,The subscription is too expensive for a notes app. Five years user here. (#135)
+syn-136,2026-07-13,4,Would love to see a dark mode option. Five years user here. (#136)
+syn-137,2026-07-19,4,Would love to see a dark mode option. Five years user here. (#137)
+syn-138,2026-07-18,4,Please add an OLED dark theme. Hope this helps. (#138)
+syn-139,2026-07-24,4,"Cross-device sync just works, never lost a note. Really. (#139)"
+syn-140,2026-07-24,5,"Cross-device sync just works, never lost a note. Please fix soon. (#140)"
+syn-141,2026-07-22,4,"Sync between my phone and laptop is instant, love it. Hope this helps. (#141)"
+syn-142,2026-07-25,4,"Cross-device sync just works, never lost a note. Hope this helps. (#142)"
+syn-143,2026-07-25,5,"Sync between my phone and laptop is instant, love it. Five years user here. (#143)"
+syn-144,2026-07-24,4,"Sync between my phone and laptop is instant, love it. (#144)"
+syn-145,2026-07-25,5,"Simple and elegant UI, easy to find everything. Hope this helps. (#145)"
+syn-146,2026-07-25,4,"Simple and elegant UI, easy to find everything. Five years user here. (#146)"
+syn-147,2026-07-22,4,The editor is snappy and the design is beautiful. Please fix soon. (#147)
+syn-148,2026-07-20,4,"Simple and elegant UI, easy to find everything. (#148)"
+syn-149,2026-07-24,5,"Simple and elegant UI, easy to find everything. Really. (#149)"
+syn-150,2026-07-22,5,The editor is snappy and the design is beautiful. (#150)
+syn-151,2026-07-20,2,The subscription is too expensive for a notes app. Otherwise fine. (#151)
+syn-152,2026-07-21,2,Too pricey compared to free alternatives. Five years user here. (#152)
+syn-153,2026-07-23,1,"Price went up again, $12 a month is too much. Please fix soon. (#153)"
+syn-154,2026-07-26,1,"Price went up again, $12 a month is too much. Please fix soon. (#154)"
+syn-155,2026-07-24,1,The subscription is too expensive for a notes app. Five years user here. (#155)
+syn-156,2026-07-21,3,Would love to see a dark mode option. (#156)
+syn-157,2026-07-25,4,Would love to see a dark mode option. Please fix soon. (#157)
+syn-158,2026-07-24,3,Would love to see a dark mode option. Otherwise fine. (#158)
+syn-159,2026-07-24,3,Please add an OLED dark theme. Otherwise fine. (#159)
+syn-160,2026-07-26,4,Please add export to PDF and Markdown. Otherwise fine. (#160)
+syn-161,2026-07-20,4,It would be great if I could export notebooks to Markdown. Five years user here. (#161)
+syn-162,2026-07-22,4,It would be great if I could export notebooks to Markdown. Please fix soon. (#162)
+syn-163,2026-07-24,4,Wish I could export all my notes at once. Please fix soon. (#163)
+syn-164,2026-07-28,4,"Sync between my phone and laptop is instant, love it. Really. (#164)"
+syn-165,2026-07-28,5,"Sync between my phone and laptop is instant, love it. Hope this helps. (#165)"
+syn-166,2026-08-01,5,"Sync between my phone and laptop is instant, love it. Really. (#166)"
+syn-167,2026-08-02,4,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#167)"
+syn-168,2026-08-01,5,"Sync between my phone and laptop is instant, love it. Really. (#168)"
+syn-169,2026-07-29,4,"Sync between my phone and laptop is instant, love it. Really. (#169)"
+syn-170,2026-08-02,4,"Sync between my phone and laptop is instant, love it. Please fix soon. (#170)"
+syn-171,2026-07-29,4,"Clean, fast interface. Best notes app I've used. (#171)"
+syn-172,2026-07-30,4,"Simple and elegant UI, easy to find everything. (#172)"
+syn-173,2026-07-29,5,The editor is snappy and the design is beautiful. Five years user here. (#173)
+syn-174,2026-07-28,4,"Simple and elegant UI, easy to find everything. Hope this helps. (#174)"
+syn-175,2026-08-01,4,"Simple and elegant UI, easy to find everything. (#175)"
+syn-176,2026-08-02,4,"Simple and elegant UI, easy to find everything. Five years user here. (#176)"
+syn-177,2026-07-30,4,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#177)"
+syn-178,2026-07-27,4,The editor is snappy and the design is beautiful. Five years user here. (#178)
+syn-179,2026-08-01,1,The subscription is too expensive for a notes app. Otherwise fine. (#179)
+syn-180,2026-07-30,1,"Price went up again, $12 a month is too much. Please fix soon. (#180)"
+syn-181,2026-07-28,2,Too pricey compared to free alternatives. Please fix soon. (#181)
+syn-182,2026-07-30,2,"Price went up again, $12 a month is too much. (#182)"
+syn-183,2026-07-30,1,Too pricey compared to free alternatives. Please fix soon. (#183)
+syn-184,2026-07-29,2,App crashes every time I open a note since the latest update. Hope this helps. (#184)
+syn-185,2026-07-31,2,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#185)"
+syn-186,2026-07-27,1,"Update broke the app, it freezes and crashes when I search. Otherwise fine. (#186)"
+syn-187,2026-08-02,4,Please add an OLED dark theme. Otherwise fine. (#187)
+syn-188,2026-07-28,3,Would love to see a dark mode option. Otherwise fine. (#188)
+syn-189,2026-08-07,4,"Cross-device sync just works, never lost a note. Please fix soon. (#189)"
+syn-190,2026-08-04,4,"Cross-device sync just works, never lost a note. (#190)"
+syn-191,2026-08-06,5,"Cross-device sync just works, never lost a note. Otherwise fine. (#191)"
+syn-192,2026-08-09,4,"Sync between my phone and laptop is instant, love it. (#192)"
+syn-193,2026-08-05,5,Notes sync flawlessly across devices. Please fix soon. (#193)
+syn-194,2026-08-03,4,"Simple and elegant UI, easy to find everything. Hope this helps. (#194)"
+syn-195,2026-08-06,5,The editor is snappy and the design is beautiful. (#195)
+syn-196,2026-08-04,4,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#196)"
+syn-197,2026-08-04,4,The editor is snappy and the design is beautiful. Please fix soon. (#197)
+syn-198,2026-08-05,1,Too pricey compared to free alternatives. (#198)
+syn-199,2026-08-09,2,Too pricey compared to free alternatives. (#199)
+syn-200,2026-08-09,2,"Price went up again, $12 a month is too much. Please fix soon. (#200)"
+syn-201,2026-08-07,2,"Price went up again, $12 a month is too much. Otherwise fine. (#201)"
+syn-202,2026-08-05,3,Would love to see a dark mode option. Five years user here. (#202)
+syn-203,2026-08-06,3,I wish there was a true dark mode for night writing. Hope this helps. (#203)
+syn-204,2026-08-03,3,Wish I could export all my notes at once. (#204)
+syn-205,2026-08-03,3,Wish I could export all my notes at once. (#205)
+syn-206,2026-08-06,3,Wish I could export all my notes at once. (#206)
+syn-207,2026-08-07,4,Please add export to PDF and Markdown. Hope this helps. (#207)
+syn-208,2026-08-16,5,Notes sync flawlessly across devices. Five years user here. (#208)
+syn-209,2026-08-10,5,Notes sync flawlessly across devices. Hope this helps. (#209)
+syn-210,2026-08-15,5,Notes sync flawlessly across devices. Really. (#210)
+syn-211,2026-08-11,5,"Sync between my phone and laptop is instant, love it. Five years user here. (#211)"
+syn-212,2026-08-13,5,"Sync between my phone and laptop is instant, love it. Really. (#212)"
+syn-213,2026-08-11,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#213)"
+syn-214,2026-08-11,5,"Simple and elegant UI, easy to find everything. Five years user here. (#214)"
+syn-215,2026-08-11,5,The editor is snappy and the design is beautiful. Please fix soon. (#215)
+syn-216,2026-08-12,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#216)"
+syn-217,2026-08-15,5,"Clean, fast interface. Best notes app I've used. Really. (#217)"
+syn-218,2026-08-11,4,The editor is snappy and the design is beautiful. (#218)
+syn-219,2026-08-16,5,"Simple and elegant UI, easy to find everything. (#219)"
+syn-220,2026-08-15,4,"Clean, fast interface. Best notes app I've used. Hope this helps. (#220)"
+syn-221,2026-08-16,1,The subscription is too expensive for a notes app. Really. (#221)
+syn-222,2026-08-13,2,Too pricey compared to free alternatives. (#222)
+syn-223,2026-08-12,2,Too pricey compared to free alternatives. Hope this helps. (#223)
+syn-224,2026-08-11,2,The subscription is too expensive for a notes app. (#224)
+syn-225,2026-08-10,4,Would love to see a dark mode option. Five years user here. (#225)
+syn-226,2026-08-11,3,I wish there was a true dark mode for night writing. Hope this helps. (#226)
+syn-227,2026-08-21,4,"Cross-device sync just works, never lost a note. Otherwise fine. (#227)"
+syn-228,2026-08-19,4,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#228)"
+syn-229,2026-08-21,5,"Sync between my phone and laptop is instant, love it. Really. (#229)"
+syn-230,2026-08-19,4,"Cross-device sync just works, never lost a note. Really. (#230)"
+syn-231,2026-08-21,4,Notes sync flawlessly across devices. Otherwise fine. (#231)
+syn-232,2026-08-17,4,"Clean, fast interface. Best notes app I've used. Really. (#232)"
+syn-233,2026-08-17,4,"Clean, fast interface. Best notes app I've used. Five years user here. (#233)"
+syn-234,2026-08-18,4,The editor is snappy and the design is beautiful. Please fix soon. (#234)
+syn-235,2026-08-23,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#235)"
+syn-236,2026-08-20,1,Too pricey compared to free alternatives. Hope this helps. (#236)
+syn-237,2026-08-20,2,"Price went up again, $12 a month is too much. Really. (#237)"
+syn-238,2026-08-21,1,The subscription is too expensive for a notes app. (#238)
+syn-239,2026-08-22,1,"Price went up again, $12 a month is too much. Five years user here. (#239)"
+syn-240,2026-08-18,2,"Price went up again, $12 a month is too much. Five years user here. (#240)"
+syn-241,2026-08-19,4,Would love to see a dark mode option. Hope this helps. (#241)
+syn-242,2026-08-21,3,Would love to see a dark mode option. (#242)
+syn-243,2026-08-23,3,I wish there was a true dark mode for night writing. Five years user here. (#243)
+syn-244,2026-08-20,4,Please add an OLED dark theme. Otherwise fine. (#244)
+syn-245,2026-08-25,4,"Sync between my phone and laptop is instant, love it. Five years user here. (#245)"
+syn-246,2026-08-30,5,"Cross-device sync just works, never lost a note. Otherwise fine. (#246)"
+syn-247,2026-08-30,5,"Cross-device sync just works, never lost a note. Really. (#247)"
+syn-248,2026-08-28,5,Notes sync flawlessly across devices. Otherwise fine. (#248)
+syn-249,2026-08-27,4,Notes sync flawlessly across devices. Please fix soon. (#249)
+syn-250,2026-08-25,4,Notes sync flawlessly across devices. (#250)
+syn-251,2026-08-26,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#251)"
+syn-252,2026-08-24,4,"Simple and elegant UI, easy to find everything. Please fix soon. (#252)"
+syn-253,2026-08-26,5,"Simple and elegant UI, easy to find everything. Otherwise fine. (#253)"
+syn-254,2026-08-26,5,The editor is snappy and the design is beautiful. (#254)
+syn-255,2026-08-25,1,Too pricey compared to free alternatives. Five years user here. (#255)
+syn-256,2026-08-27,2,"Price went up again, $12 a month is too much. Five years user here. (#256)"
+syn-257,2026-08-25,2,The subscription is too expensive for a notes app. Otherwise fine. (#257)
+syn-258,2026-08-26,1,"Update broke the app, it freezes and crashes when I search. Hope this helps. (#258)"
+syn-259,2026-08-27,2,"Update broke the app, it freezes and crashes when I search. Five years user here. (#259)"
+syn-260,2026-08-26,4,Would love to see a dark mode option. Otherwise fine. (#260)
+syn-261,2026-08-27,4,Please add an OLED dark theme. (#261)
+syn-262,2026-08-29,3,Please add an OLED dark theme. Five years user here. (#262)
+syn-263,2026-08-24,3,Would love to see a dark mode option. (#263)
+syn-264,2026-08-24,3,Please add export to PDF and Markdown. Really. (#264)
+syn-265,2026-08-25,4,Please add export to PDF and Markdown. (#265)
+syn-266,2026-08-28,3,It would be great if I could export notebooks to Markdown. Five years user here. (#266)
+syn-267,2026-08-25,3,It would be great if I could export notebooks to Markdown. Otherwise fine. (#267)
+syn-268,2026-09-06,4,Notes sync flawlessly across devices. Five years user here. (#268)
+syn-269,2026-09-06,4,"Cross-device sync just works, never lost a note. Really. (#269)"
+syn-270,2026-09-02,4,Notes sync flawlessly across devices. Five years user here. (#270)
+syn-271,2026-09-03,5,"Cross-device sync just works, never lost a note. Please fix soon. (#271)"
+syn-272,2026-08-31,5,Notes sync flawlessly across devices. (#272)
+syn-273,2026-09-05,4,"Sync between my phone and laptop is instant, love it. Hope this helps. (#273)"
+syn-274,2026-09-05,5,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#274)"
+syn-275,2026-09-04,4,"Simple and elegant UI, easy to find everything. Five years user here. (#275)"
+syn-276,2026-09-01,4,The editor is snappy and the design is beautiful. (#276)
+syn-277,2026-09-05,4,"Clean, fast interface. Best notes app I've used. Please fix soon. (#277)"
+syn-278,2026-09-04,5,The editor is snappy and the design is beautiful. Please fix soon. (#278)
+syn-279,2026-09-05,4,The editor is snappy and the design is beautiful. Really. (#279)
+syn-280,2026-08-31,4,The editor is snappy and the design is beautiful. Otherwise fine. (#280)
+syn-281,2026-09-03,5,"Simple and elegant UI, easy to find everything. (#281)"
+syn-282,2026-09-06,2,"Price went up again, $12 a month is too much. Five years user here. (#282)"
+syn-283,2026-09-04,1,"Price went up again, $12 a month is too much. Five years user here. (#283)"
+syn-284,2026-09-01,1,Too pricey compared to free alternatives. Five years user here. (#284)
+syn-285,2026-09-06,1,"Price went up again, $12 a month is too much. Please fix soon. (#285)"
+syn-286,2026-09-04,2,"Price went up again, $12 a month is too much. Really. (#286)"
+syn-287,2026-09-04,3,Would love to see a dark mode option. Really. (#287)
+syn-288,2026-09-02,4,Please add an OLED dark theme. Otherwise fine. (#288)
+syn-289,2026-09-09,4,"Cross-device sync just works, never lost a note. (#289)"
+syn-290,2026-09-13,5,"Cross-device sync just works, never lost a note. Please fix soon. (#290)"
+syn-291,2026-09-09,4,"Sync between my phone and laptop is instant, love it. Five years user here. (#291)"
+syn-292,2026-09-13,5,"Cross-device sync just works, never lost a note. Please fix soon. (#292)"
+syn-293,2026-09-09,4,Notes sync flawlessly across devices. (#293)
+syn-294,2026-09-09,5,"Sync between my phone and laptop is instant, love it. Five years user here. (#294)"
+syn-295,2026-09-07,4,"Cross-device sync just works, never lost a note. Five years user here. (#295)"
+syn-296,2026-09-07,5,The editor is snappy and the design is beautiful. Please fix soon. (#296)
+syn-297,2026-09-12,4,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#297)"
+syn-298,2026-09-07,4,"Simple and elegant UI, easy to find everything. Really. (#298)"
+syn-299,2026-09-09,4,"Simple and elegant UI, easy to find everything. (#299)"
+syn-300,2026-09-10,5,The editor is snappy and the design is beautiful. Five years user here. (#300)
+syn-301,2026-09-11,4,The editor is snappy and the design is beautiful. Five years user here. (#301)
+syn-302,2026-09-10,4,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#302)"
+syn-303,2026-09-08,2,The subscription is too expensive for a notes app. Hope this helps. (#303)
+syn-304,2026-09-12,1,Too pricey compared to free alternatives. Please fix soon. (#304)
+syn-305,2026-09-07,1,The subscription is too expensive for a notes app. Please fix soon. (#305)
+syn-306,2026-09-12,1,"Constant crashes after the update, lost an hour of writing. Otherwise fine. (#306)"
+syn-307,2026-09-08,3,I wish there was a true dark mode for night writing. Really. (#307)
+syn-308,2026-09-10,3,Please add export to PDF and Markdown. Please fix soon. (#308)
+syn-309,2026-09-07,3,Please add export to PDF and Markdown. Five years user here. (#309)
+syn-310,2026-09-09,3,Please add export to PDF and Markdown. Otherwise fine. (#310)
+syn-311,2026-09-14,4,Notes sync flawlessly across devices. Really. (#311)
+syn-312,2026-09-15,5,"Sync between my phone and laptop is instant, love it. Five years user here. (#312)"
+syn-313,2026-09-16,5,"Sync between my phone and laptop is instant, love it. (#313)"
+syn-314,2026-09-20,5,"Sync between my phone and laptop is instant, love it. Hope this helps. (#314)"
+syn-315,2026-09-19,5,Notes sync flawlessly across devices. (#315)
+syn-316,2026-09-20,5,"Cross-device sync just works, never lost a note. Hope this helps. (#316)"
+syn-317,2026-09-17,5,"Cross-device sync just works, never lost a note. Please fix soon. (#317)"
+syn-318,2026-09-17,5,"Clean, fast interface. Best notes app I've used. Really. (#318)"
+syn-319,2026-09-16,4,"Clean, fast interface. Best notes app I've used. Really. (#319)"
+syn-320,2026-09-16,5,The editor is snappy and the design is beautiful. Otherwise fine. (#320)
+syn-321,2026-09-14,4,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#321)"
+syn-322,2026-09-20,4,The editor is snappy and the design is beautiful. Really. (#322)
+syn-323,2026-09-14,4,"Clean, fast interface. Best notes app I've used. Really. (#323)"
+syn-324,2026-09-18,5,"Clean, fast interface. Best notes app I've used. Please fix soon. (#324)"
+syn-325,2026-09-14,2,Too pricey compared to free alternatives. Five years user here. (#325)
+syn-326,2026-09-17,2,Too pricey compared to free alternatives. Really. (#326)
+syn-327,2026-09-18,1,The subscription is too expensive for a notes app. Really. (#327)
+syn-328,2026-09-18,2,"Price went up again, $12 a month is too much. Please fix soon. (#328)"
+syn-329,2026-09-18,2,Too pricey compared to free alternatives. Five years user here. (#329)
+syn-330,2026-09-20,2,Too pricey compared to free alternatives. Really. (#330)
+syn-331,2026-09-16,1,"Constant crashes after the update, lost an hour of writing. Five years user here. (#331)"
+syn-332,2026-09-18,1,App crashes every time I open a note since the latest update. Really. (#332)
+syn-333,2026-09-15,4,Would love to see a dark mode option. Hope this helps. (#333)
+syn-334,2026-09-17,3,Please add an OLED dark theme. Five years user here. (#334)
+syn-335,2026-09-20,3,It would be great if I could export notebooks to Markdown. Really. (#335)
+syn-336,2026-09-18,4,Wish I could export all my notes at once. Really. (#336)
+syn-337,2026-09-14,4,Wish I could export all my notes at once. (#337)
+syn-338,2026-09-27,5,"Cross-device sync just works, never lost a note. Really. (#338)"
+syn-339,2026-09-27,5,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#339)"
+syn-340,2026-09-21,5,Notes sync flawlessly across devices. Otherwise fine. (#340)
+syn-341,2026-09-21,5,"Cross-device sync just works, never lost a note. Otherwise fine. (#341)"
+syn-342,2026-09-26,5,"Sync between my phone and laptop is instant, love it. Please fix soon. (#342)"
+syn-343,2026-09-23,4,"Cross-device sync just works, never lost a note. Really. (#343)"
+syn-344,2026-09-25,5,Notes sync flawlessly across devices. Five years user here. (#344)
+syn-345,2026-09-26,4,The editor is snappy and the design is beautiful. Five years user here. (#345)
+syn-346,2026-09-22,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#346)"
+syn-347,2026-09-23,4,"Clean, fast interface. Best notes app I've used. (#347)"
+syn-348,2026-09-22,4,"Simple and elegant UI, easy to find everything. (#348)"
+syn-349,2026-09-24,5,"Clean, fast interface. Best notes app I've used. Five years user here. (#349)"
+syn-350,2026-09-21,5,"Clean, fast interface. Best notes app I've used. (#350)"
+syn-351,2026-09-26,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#351)"
+syn-352,2026-09-26,1,"Price went up again, $12 a month is too much. Five years user here. (#352)"
+syn-353,2026-09-22,2,Too pricey compared to free alternatives. Please fix soon. (#353)
+syn-354,2026-09-23,1,The subscription is too expensive for a notes app. Five years user here. (#354)
+syn-355,2026-09-24,3,Would love to see a dark mode option. (#355)
+syn-356,2026-09-24,3,It would be great if I could export notebooks to Markdown. (#356)
+syn-357,2026-09-22,4,It would be great if I could export notebooks to Markdown. Five years user here. (#357)
+syn-358,2026-10-01,5,"Cross-device sync just works, never lost a note. Hope this helps. (#358)"
+syn-359,2026-09-28,4,Notes sync flawlessly across devices. Five years user here. (#359)
+syn-360,2026-10-04,5,"Sync between my phone and laptop is instant, love it. Please fix soon. (#360)"
+syn-361,2026-09-30,5,"Sync between my phone and laptop is instant, love it. (#361)"
+syn-362,2026-09-28,5,Notes sync flawlessly across devices. Hope this helps. (#362)
+syn-363,2026-09-30,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#363)"
+syn-364,2026-09-28,4,"Simple and elegant UI, easy to find everything. Please fix soon. (#364)"
+syn-365,2026-09-28,4,"Simple and elegant UI, easy to find everything. Really. (#365)"
+syn-366,2026-09-29,4,"Simple and elegant UI, easy to find everything. (#366)"
+syn-367,2026-10-01,5,The editor is snappy and the design is beautiful. Really. (#367)
+syn-368,2026-10-03,4,The editor is snappy and the design is beautiful. Please fix soon. (#368)
+syn-369,2026-09-30,5,"Clean, fast interface. Best notes app I've used. Really. (#369)"
+syn-370,2026-10-02,2,The subscription is too expensive for a notes app. Really. (#370)
+syn-371,2026-09-30,2,Too pricey compared to free alternatives. Really. (#371)
+syn-372,2026-10-03,1,Too pricey compared to free alternatives. Hope this helps. (#372)
+syn-373,2026-10-03,2,"Price went up again, $12 a month is too much. (#373)"
+syn-374,2026-09-29,2,"Price went up again, $12 a month is too much. Hope this helps. (#374)"
+syn-375,2026-10-04,1,The subscription is too expensive for a notes app. Otherwise fine. (#375)
+syn-376,2026-10-01,1,App crashes every time I open a note since the latest update. Really. (#376)
+syn-377,2026-10-04,1,"Constant crashes after the update, lost an hour of writing. Otherwise fine. (#377)"
+syn-378,2026-09-29,2,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#378)"
+syn-379,2026-10-01,3,It would be great if I could export notebooks to Markdown. Five years user here. (#379)
+syn-380,2026-10-07,5,Notes sync flawlessly across devices. Five years user here. (#380)
+syn-381,2026-10-07,4,"Sync between my phone and laptop is instant, love it. Hope this helps. (#381)"
+syn-382,2026-10-07,5,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#382)"
+syn-383,2026-10-06,4,"Sync between my phone and laptop is instant, love it. Really. (#383)"
+syn-384,2026-10-06,4,Notes sync flawlessly across devices. Hope this helps. (#384)
+syn-385,2026-10-06,5,"Simple and elegant UI, easy to find everything. Otherwise fine. (#385)"
+syn-386,2026-10-08,4,"Simple and elegant UI, easy to find everything. Really. (#386)"
+syn-387,2026-10-08,5,"Simple and elegant UI, easy to find everything. Five years user here. (#387)"
+syn-388,2026-10-11,5,"Clean, fast interface. Best notes app I've used. (#388)"
+syn-389,2026-10-09,4,The editor is snappy and the design is beautiful. (#389)
+syn-390,2026-10-08,5,The editor is snappy and the design is beautiful. Really. (#390)
+syn-391,2026-10-08,2,"Price went up again, $12 a month is too much. Really. (#391)"
+syn-392,2026-10-08,1,"Price went up again, $12 a month is too much. Really. (#392)"
+syn-393,2026-10-08,2,The subscription is too expensive for a notes app. Hope this helps. (#393)
+syn-394,2026-10-07,1,"Constant crashes after the update, lost an hour of writing. (#394)"
+syn-395,2026-10-09,3,Please add an OLED dark theme. Hope this helps. (#395)
+syn-396,2026-10-08,3,Please add an OLED dark theme. Five years user here. (#396)
+syn-397,2026-10-06,3,It would be great if I could export notebooks to Markdown. Hope this helps. (#397)
+syn-398,2026-10-09,4,Wish I could export all my notes at once. Really. (#398)
+syn-399,2026-10-07,4,Wish I could export all my notes at once. Hope this helps. (#399)
+syn-400,2026-10-10,4,It would be great if I could export notebooks to Markdown. Hope this helps. (#400)
+syn-401,2026-10-16,5,Notes sync flawlessly across devices. Hope this helps. (#401)
+syn-402,2026-10-14,4,Notes sync flawlessly across devices. Please fix soon. (#402)
+syn-403,2026-10-17,4,"Sync between my phone and laptop is instant, love it. Five years user here. (#403)"
+syn-404,2026-10-17,4,"Cross-device sync just works, never lost a note. Please fix soon. (#404)"
+syn-405,2026-10-14,5,"Simple and elegant UI, easy to find everything. Otherwise fine. (#405)"
+syn-406,2026-10-15,5,"Clean, fast interface. Best notes app I've used. Really. (#406)"
+syn-407,2026-10-16,5,"Clean, fast interface. Best notes app I've used. Please fix soon. (#407)"
+syn-408,2026-10-12,5,"Clean, fast interface. Best notes app I've used. Hope this helps. (#408)"
+syn-409,2026-10-13,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#409)"
+syn-410,2026-10-16,4,"Clean, fast interface. Best notes app I've used. (#410)"
+syn-411,2026-10-14,2,Too pricey compared to free alternatives. Really. (#411)
+syn-412,2026-10-15,2,"Price went up again, $12 a month is too much. (#412)"
+syn-413,2026-10-13,2,Too pricey compared to free alternatives. Five years user here. (#413)
+syn-414,2026-10-12,2,The subscription is too expensive for a notes app. Otherwise fine. (#414)
+syn-415,2026-10-13,2,"Price went up again, $12 a month is too much. Please fix soon. (#415)"
+syn-416,2026-10-16,1,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#416)"
+syn-417,2026-10-14,2,"After updating to 4.2 it crashes on launch, can't access my notes. Otherwise fine. (#417)"
+syn-418,2026-10-18,3,I wish there was a true dark mode for night writing. (#418)
+syn-419,2026-10-15,4,I wish there was a true dark mode for night writing. Otherwise fine. (#419)
+syn-420,2026-10-19,5,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#420)"
+syn-421,2026-10-20,5,Notes sync flawlessly across devices. Really. (#421)
+syn-422,2026-10-22,5,Notes sync flawlessly across devices. Hope this helps. (#422)
+syn-423,2026-10-21,5,Notes sync flawlessly across devices. Five years user here. (#423)
+syn-424,2026-10-20,4,"Cross-device sync just works, never lost a note. Please fix soon. (#424)"
+syn-425,2026-10-22,4,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#425)"
+syn-426,2026-10-24,4,"Clean, fast interface. Best notes app I've used. Really. (#426)"
+syn-427,2026-10-24,5,"Simple and elegant UI, easy to find everything. Hope this helps. (#427)"
+syn-428,2026-10-24,5,The editor is snappy and the design is beautiful. (#428)
+syn-429,2026-10-20,4,"Clean, fast interface. Best notes app I've used. (#429)"
+syn-430,2026-10-22,5,"Simple and elegant UI, easy to find everything. (#430)"
+syn-431,2026-10-23,2,The subscription is too expensive for a notes app. (#431)
+syn-432,2026-10-24,1,Too pricey compared to free alternatives. Really. (#432)
+syn-433,2026-10-19,1,"Price went up again, $12 a month is too much. Otherwise fine. (#433)"
+syn-434,2026-10-19,1,Too pricey compared to free alternatives. Otherwise fine. (#434)
+syn-435,2026-10-22,4,Please add an OLED dark theme. Hope this helps. (#435)
+syn-436,2026-10-24,3,Please add an OLED dark theme. Otherwise fine. (#436)
+syn-437,2026-10-24,4,I wish there was a true dark mode for night writing. Five years user here. (#437)
+syn-438,2026-10-19,4,I wish there was a true dark mode for night writing. (#438)
+syn-439,2026-10-25,4,Wish I could export all my notes at once. Five years user here. (#439)
+syn-440,2026-10-25,3,Please add export to PDF and Markdown. (#440)
+syn-441,2026-10-25,4,It would be great if I could export notebooks to Markdown. (#441)
+syn-442,2026-10-21,3,Wish I could export all my notes at once. Hope this helps. (#442)
+syn-443,2026-11-01,4,Notes sync flawlessly across devices. Otherwise fine. (#443)
+syn-444,2026-10-27,4,Notes sync flawlessly across devices. Otherwise fine. (#444)
+syn-445,2026-10-26,5,Notes sync flawlessly across devices. Please fix soon. (#445)
+syn-446,2026-10-26,4,Notes sync flawlessly across devices. Really. (#446)
+syn-447,2026-10-26,5,Notes sync flawlessly across devices. (#447)
+syn-448,2026-10-28,4,"Sync between my phone and laptop is instant, love it. Really. (#448)"
+syn-449,2026-10-30,5,"Sync between my phone and laptop is instant, love it. Please fix soon. (#449)"
+syn-450,2026-10-31,4,The editor is snappy and the design is beautiful. Hope this helps. (#450)
+syn-451,2026-10-29,5,"Simple and elegant UI, easy to find everything. Really. (#451)"
+syn-452,2026-11-01,5,"Clean, fast interface. Best notes app I've used. Otherwise fine. (#452)"
+syn-453,2026-10-26,5,"Simple and elegant UI, easy to find everything. Really. (#453)"
+syn-454,2026-10-27,5,"Simple and elegant UI, easy to find everything. Really. (#454)"
+syn-455,2026-10-28,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#455)"
+syn-456,2026-10-30,5,"Clean, fast interface. Best notes app I've used. Five years user here. (#456)"
+syn-457,2026-10-29,4,"Clean, fast interface. Best notes app I've used. (#457)"
+syn-458,2026-11-01,2,The subscription is too expensive for a notes app. Hope this helps. (#458)
+syn-459,2026-10-26,2,The subscription is too expensive for a notes app. (#459)
+syn-460,2026-10-26,2,Too pricey compared to free alternatives. (#460)
+syn-461,2026-10-28,2,The subscription is too expensive for a notes app. (#461)
+syn-462,2026-10-29,2,"Price went up again, $12 a month is too much. Please fix soon. (#462)"
+syn-463,2026-10-31,1,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#463)"
+syn-464,2026-10-26,1,"Update broke the app, it freezes and crashes when I search. Hope this helps. (#464)"
+syn-465,2026-10-27,4,I wish there was a true dark mode for night writing. (#465)
+syn-466,2026-10-30,3,Wish I could export all my notes at once. Hope this helps. (#466)
+syn-467,2026-10-26,4,Wish I could export all my notes at once. Otherwise fine. (#467)
+syn-468,2026-10-26,4,Wish I could export all my notes at once. Really. (#468)
+syn-469,2026-10-31,4,Please add export to PDF and Markdown. Five years user here. (#469)
+syn-470,2026-11-07,5,Notes sync flawlessly across devices. Hope this helps. (#470)
+syn-471,2026-11-05,5,"Cross-device sync just works, never lost a note. Please fix soon. (#471)"
+syn-472,2026-11-02,5,Notes sync flawlessly across devices. Really. (#472)
+syn-473,2026-11-07,5,Notes sync flawlessly across devices. Please fix soon. (#473)
+syn-474,2026-11-03,5,"Simple and elegant UI, easy to find everything. Five years user here. (#474)"
+syn-475,2026-11-04,5,"Clean, fast interface. Best notes app I've used. Hope this helps. (#475)"
+syn-476,2026-11-08,4,The editor is snappy and the design is beautiful. Please fix soon. (#476)
+syn-477,2026-11-06,4,"Simple and elegant UI, easy to find everything. Five years user here. (#477)"
+syn-478,2026-11-06,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#478)"
+syn-479,2026-11-03,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#479)"
+syn-480,2026-11-02,4,"Clean, fast interface. Best notes app I've used. Five years user here. (#480)"
+syn-481,2026-11-05,2,"Price went up again, $12 a month is too much. Five years user here. (#481)"
+syn-482,2026-11-04,2,Too pricey compared to free alternatives. Really. (#482)
+syn-483,2026-11-04,2,"Price went up again, $12 a month is too much. (#483)"
+syn-484,2026-11-05,2,"Price went up again, $12 a month is too much. Hope this helps. (#484)"
+syn-485,2026-11-03,1,Too pricey compared to free alternatives. Otherwise fine. (#485)
+syn-486,2026-11-02,2,The subscription is too expensive for a notes app. Really. (#486)
+syn-487,2026-11-05,4,Please add an OLED dark theme. Please fix soon. (#487)
+syn-488,2026-11-06,4,Would love to see a dark mode option. Really. (#488)
+syn-489,2026-11-05,4,Would love to see a dark mode option. Otherwise fine. (#489)
+syn-490,2026-11-06,3,I wish there was a true dark mode for night writing. Hope this helps. (#490)
+syn-491,2026-11-15,4,"Cross-device sync just works, never lost a note. Hope this helps. (#491)"
+syn-492,2026-11-15,4,"Sync between my phone and laptop is instant, love it. Please fix soon. (#492)"
+syn-493,2026-11-13,4,"Sync between my phone and laptop is instant, love it. (#493)"
+syn-494,2026-11-15,4,Notes sync flawlessly across devices. Really. (#494)
+syn-495,2026-11-10,4,Notes sync flawlessly across devices. Please fix soon. (#495)
+syn-496,2026-11-12,5,"Simple and elegant UI, easy to find everything. Hope this helps. (#496)"
+syn-497,2026-11-12,4,The editor is snappy and the design is beautiful. Hope this helps. (#497)
+syn-498,2026-11-09,5,The editor is snappy and the design is beautiful. Really. (#498)
+syn-499,2026-11-12,4,The editor is snappy and the design is beautiful. Really. (#499)
+syn-500,2026-11-10,4,"Clean, fast interface. Best notes app I've used. Five years user here. (#500)"
+syn-501,2026-11-15,1,"Price went up again, $12 a month is too much. Otherwise fine. (#501)"
+syn-502,2026-11-14,1,"Price went up again, $12 a month is too much. Otherwise fine. (#502)"
+syn-503,2026-11-11,1,"Price went up again, $12 a month is too much. Really. (#503)"
+syn-504,2026-11-14,2,"After updating to 4.2 it crashes on launch, can't access my notes. Really. (#504)"
+syn-505,2026-11-14,2,App crashes every time I open a note since the latest update. Really. (#505)
+syn-506,2026-11-15,2,"After updating to 4.2 it crashes on launch, can't access my notes. Otherwise fine. (#506)"
+syn-507,2026-11-11,1,App crashes every time I open a note since the latest update. Five years user here. (#507)
+syn-508,2026-11-11,1,"Constant crashes after the update, lost an hour of writing. Otherwise fine. (#508)"
+syn-509,2026-11-13,1,"After updating to 4.2 it crashes on launch, can't access my notes. Hope this helps. (#509)"
+syn-510,2026-11-11,1,"Update broke the app, it freezes and crashes when I search. Please fix soon. (#510)"
+syn-511,2026-11-13,2,"Update broke the app, it freezes and crashes when I search. Five years user here. (#511)"
+syn-512,2026-11-10,2,"After updating to 4.2 it crashes on launch, can't access my notes. Please fix soon. (#512)"
+syn-513,2026-11-09,1,"Constant crashes after the update, lost an hour of writing. Hope this helps. (#513)"
+syn-514,2026-11-14,2,"Update broke the app, it freezes and crashes when I search. Please fix soon. (#514)"
+syn-515,2026-11-14,1,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#515)"
+syn-516,2026-11-10,2,App crashes every time I open a note since the latest update. (#516)
+syn-517,2026-11-10,1,"Constant crashes after the update, lost an hour of writing. Really. (#517)"
+syn-518,2026-11-09,2,"Constant crashes after the update, lost an hour of writing. (#518)"
+syn-519,2026-11-11,2,App crashes every time I open a note since the latest update. Please fix soon. (#519)
+syn-520,2026-11-12,2,App crashes every time I open a note since the latest update. Please fix soon. (#520)
+syn-521,2026-11-09,1,"After updating to 4.2 it crashes on launch, can't access my notes. Please fix soon. (#521)"
+syn-522,2026-11-15,2,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#522)"
+syn-523,2026-11-15,1,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#523)"
+syn-524,2026-11-11,4,Please add an OLED dark theme. Please fix soon. (#524)
+syn-525,2026-11-13,4,Would love to see a dark mode option. (#525)
+syn-526,2026-11-12,4,Please add an OLED dark theme. Really. (#526)
+syn-527,2026-11-18,4,"Sync between my phone and laptop is instant, love it. Hope this helps. (#527)"
+syn-528,2026-11-16,4,"Sync between my phone and laptop is instant, love it. Really. (#528)"
+syn-529,2026-11-22,5,"Sync between my phone and laptop is instant, love it. Hope this helps. (#529)"
+syn-530,2026-11-18,4,Notes sync flawlessly across devices. (#530)
+syn-531,2026-11-16,4,"Sync between my phone and laptop is instant, love it. Five years user here. (#531)"
+syn-532,2026-11-16,5,Notes sync flawlessly across devices. Otherwise fine. (#532)
+syn-533,2026-11-19,4,Notes sync flawlessly across devices. Hope this helps. (#533)
+syn-534,2026-11-21,4,"Simple and elegant UI, easy to find everything. Please fix soon. (#534)"
+syn-535,2026-11-21,4,"Clean, fast interface. Best notes app I've used. (#535)"
+syn-536,2026-11-18,4,"Clean, fast interface. Best notes app I've used. (#536)"
+syn-537,2026-11-16,4,"Simple and elegant UI, easy to find everything. Five years user here. (#537)"
+syn-538,2026-11-19,4,"Clean, fast interface. Best notes app I've used. Hope this helps. (#538)"
+syn-539,2026-11-21,4,"Clean, fast interface. Best notes app I've used. Really. (#539)"
+syn-540,2026-11-19,5,The editor is snappy and the design is beautiful. Hope this helps. (#540)
+syn-541,2026-11-22,1,Too pricey compared to free alternatives. (#541)
+syn-542,2026-11-21,1,Too pricey compared to free alternatives. Really. (#542)
+syn-543,2026-11-19,1,The subscription is too expensive for a notes app. Really. (#543)
+syn-544,2026-11-19,2,Too pricey compared to free alternatives. Five years user here. (#544)
+syn-545,2026-11-21,2,"After updating to 4.2 it crashes on launch, can't access my notes. Really. (#545)"
+syn-546,2026-11-17,1,"Constant crashes after the update, lost an hour of writing. (#546)"
+syn-547,2026-11-22,2,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#547)"
+syn-548,2026-11-21,2,"After updating to 4.2 it crashes on launch, can't access my notes. Really. (#548)"
+syn-549,2026-11-18,1,"Constant crashes after the update, lost an hour of writing. Five years user here. (#549)"
+syn-550,2026-11-16,1,"Constant crashes after the update, lost an hour of writing. Five years user here. (#550)"
+syn-551,2026-11-18,2,"Update broke the app, it freezes and crashes when I search. Hope this helps. (#551)"
+syn-552,2026-11-19,1,"Update broke the app, it freezes and crashes when I search. Really. (#552)"
+syn-553,2026-11-18,1,App crashes every time I open a note since the latest update. Hope this helps. (#553)
+syn-554,2026-11-16,2,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#554)"
+syn-555,2026-11-19,2,"Constant crashes after the update, lost an hour of writing. Really. (#555)"
+syn-556,2026-11-16,1,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#556)"
+syn-557,2026-11-19,1,"Update broke the app, it freezes and crashes when I search. Please fix soon. (#557)"
+syn-558,2026-11-21,1,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#558)"
+syn-559,2026-11-17,1,"Constant crashes after the update, lost an hour of writing. (#559)"
+syn-560,2026-11-21,1,"After updating to 4.2 it crashes on launch, can't access my notes. Please fix soon. (#560)"
+syn-561,2026-11-21,1,"Constant crashes after the update, lost an hour of writing. Five years user here. (#561)"
+syn-562,2026-11-18,2,App crashes every time I open a note since the latest update. (#562)
+syn-563,2026-11-20,1,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#563)"
+syn-564,2026-11-21,4,Please add an OLED dark theme. Otherwise fine. (#564)
+syn-565,2026-11-19,4,Would love to see a dark mode option. Really. (#565)
+syn-566,2026-11-17,3,It would be great if I could export notebooks to Markdown. Five years user here. (#566)
+syn-567,2026-11-16,4,Please add export to PDF and Markdown. Really. (#567)
+syn-568,2026-11-18,3,Wish I could export all my notes at once. (#568)
+syn-569,2026-11-19,3,Please add export to PDF and Markdown. (#569)
+syn-570,2026-11-29,5,"Sync between my phone and laptop is instant, love it. Otherwise fine. (#570)"
+syn-571,2026-11-26,4,"Cross-device sync just works, never lost a note. Otherwise fine. (#571)"
+syn-572,2026-11-24,5,"Sync between my phone and laptop is instant, love it. Really. (#572)"
+syn-573,2026-11-25,4,"Sync between my phone and laptop is instant, love it. Really. (#573)"
+syn-574,2026-11-27,5,Notes sync flawlessly across devices. Five years user here. (#574)
+syn-575,2026-11-26,5,"Sync between my phone and laptop is instant, love it. Please fix soon. (#575)"
+syn-576,2026-11-29,4,The editor is snappy and the design is beautiful. Please fix soon. (#576)
+syn-577,2026-11-29,4,"Simple and elegant UI, easy to find everything. Hope this helps. (#577)"
+syn-578,2026-11-25,5,The editor is snappy and the design is beautiful. Please fix soon. (#578)
+syn-579,2026-11-24,4,"Clean, fast interface. Best notes app I've used. (#579)"
+syn-580,2026-11-26,2,Too pricey compared to free alternatives. (#580)
+syn-581,2026-11-23,2,The subscription is too expensive for a notes app. Hope this helps. (#581)
+syn-582,2026-11-25,1,The subscription is too expensive for a notes app. Five years user here. (#582)
+syn-583,2026-11-25,2,"Price went up again, $12 a month is too much. Hope this helps. (#583)"
+syn-584,2026-11-24,2,Too pricey compared to free alternatives. (#584)
+syn-585,2026-11-29,2,"After updating to 4.2 it crashes on launch, can't access my notes. Hope this helps. (#585)"
+syn-586,2026-11-25,2,"Constant crashes after the update, lost an hour of writing. Hope this helps. (#586)"
+syn-587,2026-11-25,1,"After updating to 4.2 it crashes on launch, can't access my notes. Otherwise fine. (#587)"
+syn-588,2026-11-24,2,"After updating to 4.2 it crashes on launch, can't access my notes. Hope this helps. (#588)"
+syn-589,2026-11-24,2,"Constant crashes after the update, lost an hour of writing. Otherwise fine. (#589)"
+syn-590,2026-11-29,2,"Update broke the app, it freezes and crashes when I search. Otherwise fine. (#590)"
+syn-591,2026-11-29,2,"Constant crashes after the update, lost an hour of writing. Please fix soon. (#591)"
+syn-592,2026-11-26,1,App crashes every time I open a note since the latest update. Otherwise fine. (#592)
+syn-593,2026-11-27,2,"After updating to 4.2 it crashes on launch, can't access my notes. Hope this helps. (#593)"
+syn-594,2026-11-25,2,"Constant crashes after the update, lost an hour of writing. Five years user here. (#594)"
+syn-595,2026-11-28,2,"Update broke the app, it freezes and crashes when I search. Otherwise fine. (#595)"
+syn-596,2026-11-25,2,App crashes every time I open a note since the latest update. Five years user here. (#596)
+syn-597,2026-11-28,2,"After updating to 4.2 it crashes on launch, can't access my notes. Otherwise fine. (#597)"
+syn-598,2026-11-28,1,"After updating to 4.2 it crashes on launch, can't access my notes. Hope this helps. (#598)"
+syn-599,2026-11-29,2,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#599)"
+syn-600,2026-11-28,1,"Update broke the app, it freezes and crashes when I search. Otherwise fine. (#600)"
+syn-601,2026-11-27,1,App crashes every time I open a note since the latest update. Really. (#601)
+syn-602,2026-11-29,2,"Update broke the app, it freezes and crashes when I search. (#602)"
+syn-603,2026-11-25,1,"Constant crashes after the update, lost an hour of writing. Really. (#603)"
+syn-604,2026-11-24,2,"After updating to 4.2 it crashes on launch, can't access my notes. Five years user here. (#604)"
+syn-605,2026-11-24,3,Please add an OLED dark theme. Really. (#605)
+syn-606,2026-11-29,4,Would love to see a dark mode option. Really. (#606)
+syn-607,2026-11-29,4,I wish there was a true dark mode for night writing. Otherwise fine. (#607)
+syn-0,2026-06-02,5,"Cross-device sync just works, never lost a note. Really. (#0)"
+syn-1,2026-06-06,4,"Cross-device sync just works, never lost a note. Please fix soon. (#1)"
+syn-2,2026-06-07,5,"Cross-device sync just works, never lost a note. (#2)"
+syn-3,2026-06-02,4,Notes sync flawlessly across devices. Really. (#3)
+syn-4,2026-06-05,5,"Cross-device sync just works, never lost a note. Please fix soon. (#4)"
+syn-5,2026-06-02,4,"Simple and elegant UI, easy to find everything. Otherwise fine. (#5)"
+syn-6,2026-06-06,4,"Simple and elegant UI, easy to find everything. Please fix soon. (#6)"
+syn-7,2026-06-02,4,"Simple and elegant UI, easy to find everything. (#7)"
+syn-8,2026-06-07,5,The editor is snappy and the design is beautiful. (#8)
+syn-9,2026-06-06,5,The editor is snappy and the design is beautiful. Really. (#9)
+syn-10,2026-06-04,5,"Simple and elegant UI, easy to find everything. Please fix soon. (#10)"
+syn-11,2026-06-01,4,"Clean, fast interface. Best notes app I've used. Five years user here. (#11)"
+syn-12,2026-06-03,2,"Price went up again, $12 a month is too much. Otherwise fine. (#12)"
+syn-13,2026-06-04,2,Too pricey compared to free alternatives. Five years user here. (#13)
+syn-14,2026-06-05,2,Too pricey compared to free alternatives. Five years user here. (#14)
+syn-15,2026-06-01,2,"Constant crashes after the update, lost an hour of writing. Hope this helps. (#15)"
+syn-16,2026-06-02,4,Would love to see a dark mode option. Hope this helps. (#16)
+syn-17,2026-06-05,3,Would love to see a dark mode option. Really. (#17)
+syn-18,2026-06-02,4,Would love to see a dark mode option. Hope this helps. (#18)
+syn-19,2026-06-01,4,Please add an OLED dark theme. (#19)
+syn-20,2026-06-07,3,Please add export to PDF and Markdown. Five years user here. (#20)
+syn-21,2026-06-01,4,It would be great if I could export notebooks to Markdown. Otherwise fine. (#21)
+syn-22,2026-06-07,3,It would be great if I could export notebooks to Markdown. Please fix soon. (#22)
+syn-23,2026-06-14,4,"Cross-device sync just works, never lost a note. Really. (#23)"
+syn-24,2026-06-12,5,Notes sync flawlessly across devices. Hope this helps. (#24)
